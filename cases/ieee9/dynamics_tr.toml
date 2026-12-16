@@ -1,0 +1,204 @@
+
+[[machine]]
+model = "GENROU"
+bus = 1
+id = "1"
+H = 15.76
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 1
+id = "1"
+TA_TB = 0.0
+TB = 10.0
+K = 10.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 1
+id = "1"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.0
+VMIN = 0.0
+DTURB = 0.0
+
+[[stabiliser]]
+model = "IEEEST"
+bus = 1
+id = "1"
+A1 = 1.013
+A2 = 0.013
+A3 = 0.0
+A4 = 0.0
+A5 = 1.013
+A6 = 0.113
+T1 = 3.0
+T2 = 0.02
+T3 = 0.0
+T4 = 0.0
+T5 = 1.65
+T6 = 1.65
+KS = 3.0
+LSMAX = 0.1
+LSMIN = -0.1
+VCU = 0.0
+VCL = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 2
+id = "1"
+H = 2.56
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 2
+id = "1"
+TA_TB = 0.0
+TB = 10.0
+K = 10.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 2
+id = "1"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.0
+VMIN = 0.0
+DTURB = 0.0
+
+[[stabiliser]]
+model = "IEEEST"
+bus = 2
+id = "1"
+A1 = 1.013
+A2 = 0.013
+A3 = 0.0
+A4 = 0.0
+A5 = 1.013
+A6 = 0.113
+T1 = 3.0
+T2 = 0.02
+T3 = 0.0
+T4 = 0.0
+T5 = 1.65
+T6 = 1.65
+KS = 3.0
+LSMAX = 0.1
+LSMIN = -0.1
+VCU = 0.0
+VCL = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 3
+id = "1"
+H = 3.01
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 3
+id = "1"
+TA_TB = 0.0
+TB = 10.0
+K = 10.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 3
+id = "1"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.0
+VMIN = 0.0
+DTURB = 0.0
+
+[[stabiliser]]
+model = "IEEEST"
+bus = 3
+id = "1"
+A1 = 1.013
+A2 = 0.013
+A3 = 0.0
+A4 = 0.0
+A5 = 1.013
+A6 = 0.113
+T1 = 3.0
+T2 = 0.02
+T3 = 0.0
+T4 = 0.0
+T5 = 1.65
+T6 = 1.65
+KS = 3.0
+LSMAX = 0.1
+LSMIN = -0.1
+VCU = 0.0
+VCL = 0.0

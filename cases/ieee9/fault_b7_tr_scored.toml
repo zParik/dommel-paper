@@ -1,0 +1,72 @@
+[case]
+network = "ieee9.raw"
+dynamics = "dynamics_tr.toml"
+
+[simulation]
+refine = "auto"
+dt = 50e-6
+t_end = 6.0
+
+[rms]
+dt = 5e-3
+
+[[event]]
+type = "bus_fault"
+bus = 7
+t = 1.0
+duration = 0.08335
+r_pu = 1e-4
+
+[output]
+probes = [
+  "speed(1_1)",
+  "speed(2_1)",
+  "speed(3_1)",
+  "angle(1_1)",
+  "angle(2_1)",
+  "angle(3_1)",
+  "pe(1_1)",
+  "pe(2_1)",
+  "pe(3_1)",
+  "vt(1)",
+  "vt(2)",
+  "vt(3)",
+  "vt(4)",
+  "vt(5)",
+  "vt(6)",
+  "vt(7)",
+  "vt(8)",
+  "vt(9)",
+  "v(1.a)",
+  "v(1.b)",
+  "v(1.c)",
+  "v(2.a)",
+  "v(2.b)",
+  "v(2.c)",
+  "v(3.a)",
+  "v(3.b)",
+  "v(3.c)",
+  "v(4.a)",
+  "v(4.b)",
+  "v(4.c)",
+  "v(5.a)",
+  "v(5.b)",
+  "v(5.c)",
+  "v(6.a)",
+  "v(6.b)",
+  "v(6.c)",
+  "v(7.a)",
+  "v(7.b)",
+  "v(7.c)",
+  "v(8.a)",
+  "v(8.b)",
+  "v(8.c)",
+  "v(9.a)",
+  "v(9.b)",
+  "v(9.c)",
+]
+
+[[specification]]
+name = "every_bus"
+template = "envelope"
+buses = [1, 2, 3, 4, 5, 6, 7, 8, 9]

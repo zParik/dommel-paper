@@ -1,0 +1,85 @@
+[case]
+network = "ieee9.raw"
+dynamics = "dynamics_ibr3_tr.toml"
+
+[simulation]
+refine = "auto"
+dt = 50e-6
+t_end = 6.0
+
+[rms]
+dt = 5e-3
+
+[[event]]
+type = "bus_fault"
+bus = 7
+t = 1.0
+duration = 0.08335
+r_pu = 1e-4
+
+[output]
+probes = [
+  "speed(1_1)",
+  "speed(2_1)",
+  "angle(1_1)",
+  "angle(2_1)",
+  "pe(1_1)",
+  "pe(2_1)",
+  "pe(3_1)",
+  "qe(3_1)",
+  "ip_lag(3_1)",
+  "iq_lag(3_1)",
+  "vterm_filt(3_1)",
+  "freq(3_1)",
+  "pe_cmd(3_1)",
+  "qe_cmd(3_1)",
+  "vterm(3_1)",
+  "vterm_meas(3_1)",
+  "ip(3_1)",
+  "iq(3_1)",
+  "ipcmd(3_1)",
+  "iqcmd(3_1)",
+  "pref(3_1)",
+  "qext(3_1)",
+  "vt(1)",
+  "vt(2)",
+  "vt(3)",
+  "vt(7)",
+  "v(1.a)",
+  "v(1.b)",
+  "v(1.c)",
+  "v(2.a)",
+  "v(2.b)",
+  "v(2.c)",
+  "v(3.a)",
+  "v(3.b)",
+  "v(3.c)",
+  "vt(4)",
+  "v(4.a)",
+  "v(4.b)",
+  "v(4.c)",
+  "vt(5)",
+  "v(5.a)",
+  "v(5.b)",
+  "v(5.c)",
+  "vt(6)",
+  "v(6.a)",
+  "v(6.b)",
+  "v(6.c)",
+  "v(7.a)",
+  "v(7.b)",
+  "v(7.c)",
+  "vt(8)",
+  "v(8.a)",
+  "v(8.b)",
+  "v(8.c)",
+  "vt(9)",
+  "v(9.a)",
+  "v(9.b)",
+  "v(9.c)",
+]
+
+[[specification]]
+name = "every_bus"
+template = "envelope"
+buses = [1, 2, 3, 7, 4, 5, 6, 8, 9]

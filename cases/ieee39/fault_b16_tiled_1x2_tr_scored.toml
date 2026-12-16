@@ -1,0 +1,105 @@
+[case]
+network = "39bus.raw"
+dynamics = "dynamics_tr.toml"
+
+[power_flow]
+tap_adjustment = "lock"
+
+[simulation]
+refine = "auto"
+dt = 50e-6
+t_end = 12.0
+
+[tiling]
+rows = 1
+cols = 2
+interface_buses = [37, 36, 32, 39]
+
+[rms]
+dt = 5e-3
+
+[[event]]
+type = "bus_fault"
+bus = 16
+t = 5.0
+duration = 0.08335
+r_pu = 1e-4
+
+[output]
+probes = [
+  "speed(30_G)",
+  "speed(31_G)",
+  "speed(32_G)",
+  "speed(33_G)",
+  "speed(34_G)",
+  "speed(35_G)",
+  "speed(36_G)",
+  "speed(37_G)",
+  "speed(38_G)",
+  "speed(39_G)",
+  "speed(130_G)",
+  "speed(131_G)",
+  "speed(132_G)",
+  "speed(133_G)",
+  "speed(134_G)",
+  "speed(135_G)",
+  "speed(136_G)",
+  "speed(137_G)",
+  "speed(138_G)",
+  "speed(139_G)",
+  "angle(30_G)",
+  "angle(39_G)",
+  "angle(31_G)",
+  "angle(32_G)",
+  "angle(33_G)",
+  "angle(34_G)",
+  "angle(35_G)",
+  "angle(36_G)",
+  "angle(37_G)",
+  "angle(38_G)",
+  "angle(130_G)",
+  "angle(131_G)",
+  "angle(132_G)",
+  "angle(133_G)",
+  "angle(134_G)",
+  "angle(135_G)",
+  "angle(136_G)",
+  "angle(137_G)",
+  "angle(138_G)",
+  "angle(139_G)",
+  "pe(30_G)",
+  "pe(31_G)",
+  "pe(32_G)",
+  "pe(33_G)",
+  "pe(34_G)",
+  "pe(35_G)",
+  "pe(36_G)",
+  "pe(37_G)",
+  "pe(38_G)",
+  "pe(39_G)",
+  "pe(130_G)",
+  "pe(131_G)",
+  "pe(132_G)",
+  "pe(133_G)",
+  "pe(134_G)",
+  "pe(135_G)",
+  "pe(136_G)",
+  "pe(137_G)",
+  "pe(138_G)",
+  "pe(139_G)",
+  "vt(16)",
+  "vt(32)",
+  "vt(36)",
+  "vt(37)",
+  "vt(39)",
+  "vt(116)",
+  "vt(132)",
+  "vt(136)",
+  "vt(137)",
+  "vt(139)",
+]
+
+[[specification]]
+name = "every_bus"
+template = "envelope"
+buses = [16, 32, 36, 37, 39, 116, 132, 136, 137, 139]

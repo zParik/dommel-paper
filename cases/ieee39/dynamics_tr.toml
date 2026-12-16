@@ -1,0 +1,460 @@
+
+[[machine]]
+model = "GENROU"
+bus = 30
+id = "G"
+H = 4.2
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 30
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 30
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 31
+id = "G"
+H = 3.03
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 31
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 31
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 32
+id = "G"
+H = 3.58
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 32
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 32
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 33
+id = "G"
+H = 2.86
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 33
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 33
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 34
+id = "G"
+H = 2.6
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 34
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 34
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 35
+id = "G"
+H = 3.48
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 35
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 35
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 36
+id = "G"
+H = 2.64
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 36
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 36
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 37
+id = "G"
+H = 2.43
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 37
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 37
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 38
+id = "G"
+H = 3.45
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 38
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 38
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 1.2
+VMIN = 0.0
+DTURB = 0.0
+
+[[machine]]
+model = "GENROU"
+bus = 39
+id = "G"
+H = 50.0
+D = 0.0
+Ra = 0.005
+Xd = 1.4
+Xq = 1.35
+Xdp = 0.3
+Xqp = 0.6
+Xdpp = 0.2
+Xl = 0.1
+Td0p = 6.0
+Td0pp = 0.5
+Tq0p = 1.0
+Tq0pp = 0.05
+S10 = 0.0
+S12 = 0.0
+
+[[exciter]]
+model = "SEXS"
+bus = 39
+id = "G"
+TA_TB = 0.1
+TB = 10.0
+K = 100.0
+TE = 0.1
+EMIN = 0.0
+EMAX = 3.0
+TR = 0.02
+
+[[governor]]
+model = "GAST"
+bus = 39
+id = "G"
+R = 0.08
+T1 = 0.5
+T2 = 0.5
+T3 = 3.0
+AT = 1.0
+KT = 2.0
+VMAX = 2.0
+VMIN = 0.0
+DTURB = 0.0
